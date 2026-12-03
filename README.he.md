@@ -97,7 +97,7 @@
 </table>
 
 <a name="whats-new"></a>
-<h3 align="center">✨ חוויתי, מונפש ורגוע <sub><sup>חדש</sup></sub></h3>
+<h3 align="center">✨ חוויתי, מונפש ורגוע</h3>
 <p align="center">כל האתר זז: אנימציות רכות בכל מקום, אבל על המסך רק מה שצריך באותו רגע.</p>
 
 <table>

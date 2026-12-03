@@ -95,7 +95,7 @@
 </table>
 
 <a name="whats-new"></a>
-<h3 align="center">✨ Playful, animated and calm <sub><sup>new</sup></sub></h3>
+<h3 align="center">✨ Playful, animated and calm</h3>
 <p align="center">The whole site moves: soft animations everywhere, but only what you need is on screen at once.</p>
 
 <table>
