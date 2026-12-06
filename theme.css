@@ -1,0 +1,71 @@
+/* =====================================================================
+   Okeat Lens · "Food magazine" design
+   Lime, tangerine and berry on cream paper: a camera frame finds a bowl,
+   a scan line passes, the flash goes off and the dish name pops up with
+   its nutrient bars. Titles in an elegant magazine serif.
+   ===================================================================== */
+:root{
+  --sk-paper:#fffdf6; --sk-ink:#2b2a1d; --sk-line:#ece6cf; --sk-soft:#f7f3e2; --sk-accent:#c4621c; --sk-shadow:rgba(70,60,20,.12);
+  --sk-display:"Bellefair","Frank Ruhl Libre",Georgia,serif; --sk-body:"Heebo",system-ui,sans-serif;
+  --ln-lime:#e4f4bd; --ln-lime-d:#5c8a12; --ln-tang:#ffc79e; --ln-berry:#f6b8d3; --ln-avo:#b9dd95; --ln-sun:#ffe48f;
+  --ink:#2b2a1d; --ink-soft:#66614a; --bg:#fffdf4; --card:rgba(255,253,246,.92);
+  --peach:#ffd8bd; --peach-d:#b3561a; --mint:#e1f3c6; --mint-d:#4d7a10; --lav:#f3e1ec; --lav-d:#9b3e6c; --pink:#fbd5e3; --pink-d:#a03a5c; --sun:#fff1c2; --sun-d:#9a7414;
+}
+html[data-theme="dark"]{
+  --sk-paper:#232216; --sk-ink:#f8f5e6; --sk-line:#3e3b27; --sk-soft:#2c2b1d; --sk-accent:#ffb27a;
+  --ln-lime:#3a4a1c; --ln-lime-d:#c8ec8a; --ln-tang:#6a3a1c; --ln-berry:#5c2a40; --ln-avo:#35502a; --ln-sun:#5e4c18;
+}
+body{ background:radial-gradient(900px 600px at 100% 0,#eef8d4 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#ffe6d4 0,transparent 60%),#fffdf4!important; font-family:var(--sk-body) }
+html[data-theme="dark"] body{ background:radial-gradient(900px 600px at 100% 0,#263010 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#3a2414 0,transparent 60%),#16150d!important }
+.blobs,.floaters{ display:none!important }
+h1,h2,h3,.brand span{ font-family:var(--sk-display)!important; font-weight:400!important; letter-spacing:.3px }
+h1{ font-size:clamp(2.4rem,7vw,4rem)!important }
+h1 .grad{ background:none!important; -webkit-text-fill-color:currentColor!important; color:var(--sk-accent)!important; font-style:italic }
+.squiggle{ display:none }
+header.top{ position:sticky; top:0; z-index:50; background:var(--sk-paper)!important; border-bottom:1.5px solid var(--sk-line); backdrop-filter:none!important }
+.ln-scan{ animation:ln-scan 6s ease-in-out infinite } @keyframes ln-scan{ 0%,5%{ transform:translateY(0); opacity:0 } 10%{ opacity:.8 } 40%{ transform:translateY(130px); opacity:.8 } 45%,100%{ transform:translateY(130px); opacity:0 } }
+.ln-flash{ opacity:0; animation:ln-flash 6s ease infinite } @keyframes ln-flash{ 0%,44%{ opacity:0 } 46%{ opacity:.7 } 52%,100%{ opacity:0 } }
+.ln-tag{ transform-box:fill-box; transform-origin:center; animation:ln-tag 6s cubic-bezier(.34,1.56,.64,1) infinite } @keyframes ln-tag{ 0%,48%{ transform:scale(0) } 56%,92%{ transform:scale(1) } 100%{ transform:scale(0) } }
+.lb{ transform-box:fill-box; transform-origin:right; animation:ln-bar 6s ease infinite } .lb.l2{ animation-delay:.15s } .lb.l3{ animation-delay:.3s } .lb.l4{ animation-delay:.45s }
+@keyframes ln-bar{ 0%,50%{ transform:scaleX(.1) } 62%,92%{ transform:scaleX(1) } 100%{ transform:scaleX(.1) } }
+.ln-view{ animation:ln-view 6s ease-in-out infinite; transform-origin:190px 117px } @keyframes ln-view{ 0%,100%{ transform:scale(1.08) } 30%,60%{ transform:scale(1) } }
+.ln-food{ transform-origin:190px 120px; animation:ln-food 12s linear infinite } @keyframes ln-food{ to{ transform:rotate(360deg) } }
+/* cards: menu cards on cream paper */
+.card,.upload{ background:var(--card)!important; border:2px solid var(--sk-line)!important; border-radius:22px!important; box-shadow:0 16px 28px -22px rgba(70,60,20,.45)!important }
+.stats button{ background:var(--sk-paper)!important; border:1.5px solid var(--sk-line)!important; border-radius:18px!important }
+.stats b{ font-family:var(--sk-display)!important; color:var(--sk-accent)!important; font-size:1.8rem }
+.btn:hover,.stats button:hover,.sample:hover,.card:hover{ transform:none!important }
+.btn.primary{ background:var(--ln-tang)!important; color:#6a2c08!important; border:2px solid color-mix(in srgb,var(--sk-accent) 40%,transparent)!important; box-shadow:0 3px 0 color-mix(in srgb,var(--sk-accent) 35%,transparent)!important }
+html[data-theme="dark"] .btn.primary{ color:#ffe6d4!important }
+.preview{ background:var(--ln-lime)!important; background-image:radial-gradient(circle at 30% 20%,var(--sk-paper),transparent 60%)!important; border:2px dashed color-mix(in srgb,var(--ln-lime-d) 45%,transparent)!important }
+
+/* ---------- fonts: soft and round (Varela Round for titles, Rubik for text) ---------- */
+:root{ --sk-display:"Varela Round","Rubik",system-ui,sans-serif; --sk-body:"Rubik",system-ui,sans-serif; --gr-mono:"Rubik",system-ui,sans-serif; --lk-mono:"Rubik",system-ui,sans-serif;
+  --font:"Rubik",system-ui,sans-serif; --font-display:"Varela Round","Rubik",sans-serif; --font-ui:"Rubik",system-ui,sans-serif; --font-body:"Rubik",system-ui,sans-serif }
+body,button,input,select,textarea{ font-family:"Rubik",system-ui,sans-serif }
+h1,h2,h3,.brand,.brand span,.brand b,.brand-txt b,.brand-text b,.hero-title,.sk-scene text{ font-family:"Varela Round","Rubik",system-ui,sans-serif!important; font-weight:400!important; letter-spacing:0!important; font-style:normal!important }
+
+/* ---------- shared pieces of this design layer ---------- */
+.sk-scene{ position:relative; height:190px; margin:18px auto 4px; max-width:520px; pointer-events:none }
+.sk-scene svg{ width:100%; height:100%; display:block; overflow:visible }
+.sk-scene text{ font-family:var(--sk-display) }
+/* the top bar stays put: no hover jumps or sliding pieces in it */
+.sk-calm,.sk-calm *{ transition-property:background-color,color,border-color!important; transition-duration:.2s!important; animation:none!important }
+.sk-calm a:hover,.sk-calm button:hover{ transform:none!important }
+/* the settings menu */
+.sk-cfgw{ position:relative; display:inline-flex; flex:none }
+.sk-cfg{ display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 14px; border-radius:14px; border:1.5px solid var(--sk-line); background:var(--sk-paper); color:var(--sk-ink); font:600 .92rem var(--sk-body); cursor:pointer }
+.sk-cfg:hover{ background:var(--sk-soft) }
+.sk-cfg:focus-visible{ outline:3px solid var(--sk-accent); outline-offset:2px }
+@media (max-width:640px){ .sk-cfg-t{ display:none } .sk-cfg{ width:42px; padding:0; justify-content:center } }
+.sk-panel{ position:absolute; top:calc(100% + 8px); inset-inline-end:0; z-index:1000; min-width:220px; padding:8px; border-radius:18px; background:var(--sk-paper); border:1.5px solid var(--sk-line); box-shadow:0 22px 40px -18px rgba(40,30,60,.35) }
+.sk-panel[hidden]{ display:none }
+.sk-row{ display:flex; align-items:center; justify-content:space-between; gap:14px; padding:8px 10px; border-radius:12px; color:var(--sk-ink); font:600 .92rem var(--sk-body) }
+.sk-row:hover{ background:var(--sk-soft) }
+.sk-row > :not(.sk-l){ flex:none; transform:none!important }
+.sk-bgfx{ position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden }
+.sk-bgfx i{ position:absolute; font-style:normal; font-size:24px; opacity:.2; animation:sk-drift 46s linear infinite }
+.sk-bgfx i:nth-child(1){ top:16%; animation-delay:-6s } .sk-bgfx i:nth-child(2){ top:48%; animation-duration:58s; animation-delay:-30s; font-size:18px } .sk-bgfx i:nth-child(3){ top:78%; animation-duration:52s; animation-delay:-18s } .sk-bgfx i:nth-child(4){ top:32%; animation-duration:64s; animation-delay:-44s; font-size:16px }
+@keyframes sk-drift{ from{ left:104%; transform:translateY(0) rotate(0) } 50%{ transform:translateY(-40px) rotate(14deg) } to{ left:-6%; transform:translateY(0) rotate(0) } }
+@media (prefers-reduced-motion:reduce){ .sk-scene *,.sk-bgfx i{ animation:none!important } }
+html.nk-still .sk-scene *,html.nk-still .sk-bgfx i{ animation:none!important }

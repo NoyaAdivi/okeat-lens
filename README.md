@@ -4,6 +4,8 @@
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
+<p align="center" id="sk-design"><b>🎨 <a href="theme.css">Its own design</a>:</b> a food magazine: lime, tangerine and berry, a camera frame that finds a bowl, a flash, and the dish name with its nutrient bars.<br>The top bar keeps one quiet <b>⚙️ Settings</b> menu (language, dark mode) and never shifts.</p>
+
 <p align="center">
   <a href="https://noyaadivi.github.io/okeat-lens/"><img src="https://img.shields.io/badge/Try_the_live_demo-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="Try the live demo"></a>
   <a href="#how-it-works"><img src="https://img.shields.io/badge/How_it_works-D9F3E7?style=for-the-badge&logo=pytorch&logoColor=1F7350" alt="How it works"></a>
