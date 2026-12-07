@@ -58,3 +58,42 @@
   }
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', start) : start();
 })();
+
+/* the menu: always in the middle of the top bar, and it never moves */
+(function () {
+  const ITEMS = [{"id": "drop", "ic": "📸", "he": "צילום מנה", "en": "Snap a dish"}, {"id": "goal", "ic": "🎯", "he": "היעד היומי", "en": "Daily goal"}, {"id": "faq", "ic": "❓", "he": "שאלות נפוצות", "en": "FAQ"}], HOST = 'header.top';
+  const EN = () => (document.documentElement.lang || '').toLowerCase().startsWith('en');
+  let nav;
+  function label() {
+    if (!nav) return;
+    nav.setAttribute('aria-label', EN() ? 'Main navigation' : 'ניווט ראשי');
+    nav.querySelectorAll('a').forEach((a, k) => { a.querySelector('b').textContent = EN() ? ITEMS[k].en : ITEMS[k].he; });
+  }
+  function spy() {
+    if (!nav) return;
+    let cur = '';
+    for (const i of ITEMS) { const el = document.getElementById(i.id); if (el && el.offsetParent !== null && el.getBoundingClientRect().top < innerHeight * 0.45) cur = i.id; }
+    nav.querySelectorAll('a').forEach(a => { const on = a.dataset.id === cur; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'); });
+  }
+  function build() {
+    const host = document.querySelector(HOST);
+    if (!host || host.querySelector('.sk-nav')) return;
+    host.classList.add('sk-has-nav');
+    nav = document.createElement('div');
+    nav.className = 'sk-nav'; nav.setAttribute('role', 'navigation');
+    nav.innerHTML = ITEMS.map(i => `<a href="#${i.id}" data-id="${i.id}"><span aria-hidden="true">${i.ic}</span><b></b></a>`).join('');
+    const brand = host.querySelector('.brand');
+    brand ? brand.after(nav) : host.prepend(nav);
+    nav.addEventListener('click', e => {
+      const a = e.target.closest('a'); if (!a) return;
+      const el = document.getElementById(a.dataset.id); if (!el) return;
+      e.preventDefault();
+      el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      try { window.history.replaceState(null, '', '#' + a.dataset.id); } catch (err) { }
+    });
+    label(); spy();
+    new MutationObserver(label).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    addEventListener('scroll', () => requestAnimationFrame(spy), { passive: true });
+  }
+  document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', build) : build();
+})();
