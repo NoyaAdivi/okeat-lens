@@ -6,7 +6,7 @@
 
 <p align="center"><a href="README.md"><img src="docs/readme/lang-en.svg" height="44" alt="English version"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="theme.css">עיצוב משלו</a>:</b> מגזין אוכל: ליים, מנדרינה ופירות יער, מסגרת מצלמה שמוצאת קערה, פלאש, ושם המנה עם עמודות אבות המזון.<br>בסרגל העליון יש תפריט <b>⚙️ הגדרות</b> אחד ושקט (שפה, מצב כהה), והוא לא זז.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="theme.css">עיצוב משלו</a>:</b> מגזין אוכל: ליים, מנדרינה ופירות יער, מסגרת מצלמה שמוצאת קערה, פלאש, ושם המנה עם עמודות אבות המזון.<br>בסרגל העליון יש כפתורים פשוטים לשפה ולמצב כהה, והוא לא זז.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/okeat-lens/"><img src="https://img.shields.io/badge/לדמו_החי-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="לדמו החי"></a>
