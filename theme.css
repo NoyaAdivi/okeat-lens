@@ -131,5 +131,13 @@ html[data-theme="dark"] .rt-pill{ background:#4a4170!important }
 }
 
 /* accessibility button: soft pastel in this site's own colors */
-.nk-tab{background:linear-gradient(135deg,#FFE2B8,#D8F1C8)!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
-html[data-theme="dark"] body .nk-tab{background:linear-gradient(135deg,#FFE2B8,#D8F1C8)!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}
+.nk-tab{background:#FFE2B8!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
+html[data-theme="dark"] body .nk-tab{background:#FFE2B8!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}
+
+/* polish: soft single-color buttons and readable text */
+.na-chip[aria-pressed=true]{background:#FFE2B8!important;color:#3A3345!important;border-color:transparent!important;box-shadow:0 6px 16px rgba(58,51,69,.12)!important}
+html:not([data-theme="dark"]) section.hero.sk-hero p.eyebrow{color:rgb(68,112,92)!important}
+html:not([data-theme="dark"]) #faq div.na-head span.na-eye{color:rgb(99,82,219)!important}
+html:not([data-theme="dark"]) button.na-q span.na-t span.na-tag{color:rgb(99,82,219)!important}
+html[data-theme="dark"] #presets b{color:rgb(163,157,219)!important}
+html[data-theme="dark"] #presets small{color:rgb(163,157,219)!important}
