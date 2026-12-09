@@ -141,3 +141,11 @@ html:not([data-theme="dark"]) #faq div.na-head span.na-eye{color:rgb(99,82,219)!
 html:not([data-theme="dark"]) button.na-q span.na-t span.na-tag{color:rgb(99,82,219)!important}
 html[data-theme="dark"] #presets b{color:rgb(163,157,219)!important}
 html[data-theme="dark"] #presets small{color:rgb(163,157,219)!important}
+
+/* polish 2 */
+html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#6E55B8!important}
+.to-top,.na-top{background:#F1ECFD!important;color:#6E55B8!important;border-color:transparent!important}
+html:not([data-theme="dark"]) .nb-links a.on{color:rgb(116,91,185)!important}
+html:not([data-theme="dark"]) #boostGoals button{color:#3A2F5C!important}
+#boostGoals button,#boostGoals button *{color:#3A2F5C!important}
+html[data-theme="dark"] .toast{background:#EDE6FF!important;color:#2B2A1D!important}

@@ -14,9 +14,9 @@
 
 <p align="center">
   <a href="https://github.com/NoyaAdivi/okeat-lens/actions/workflows/tests.yml"><img src="https://github.com/NoyaAdivi/okeat-lens/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/okeat-lens?color=DAD5FF&labelColor=5548C8" alt="License"></a>
-  <a href="https://github.com/NoyaAdivi/okeat-lens/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/okeat-lens?color=FFD5C9&labelColor=A8483A" alt="Last commit"></a>
-  <a href="https://github.com/NoyaAdivi/okeat-lens"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/okeat-lens?color=D9F3E7&labelColor=1F7350" alt="Top language"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/okeat-lens?color=F1ECFD&labelColor=6E55B8" alt="License"></a>
+  <a href="https://github.com/NoyaAdivi/okeat-lens/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/okeat-lens?color=F1ECFD&labelColor=6E55B8" alt="Last commit"></a>
+  <a href="https://github.com/NoyaAdivi/okeat-lens"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/okeat-lens?color=F1ECFD&labelColor=6E55B8" alt="Top language"></a>
 </p>
 
 <h3 align="center">Point your camera at a plate. See what's in it and what you can eat.</h3>
@@ -166,11 +166,11 @@ flowchart LR
   D -->|confidence ≥ 15%| E([🥗 Diet hints<br/>vegan · GF · kosher type])
   D -->|under 15%| F([🤔 Not sure, no hints])
   E --> G([🗺️ Okeat map<br/>with matching filters])
-  style A fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
-  style B fill:#FFE6DE,stroke:#E36E57,color:#2C2668
-  style C fill:#DAD5FF,stroke:#5548C8,color:#2C2668
+  style A fill:#F1ECFD,stroke:#8B6FD6,color:#2C2668
+  style B fill:#FFEBDC,stroke:#E38A5C,color:#2C2668
+  style C fill:#DAD5FF,stroke:#6E55B8,color:#2C2668
   style D fill:#FFF1C9,stroke:#B98A1E,color:#5C4410
-  style E fill:#D9F3E7,stroke:#1F7350,color:#1F4D38
+  style E fill:#E4F4BD,stroke:#1F7350,color:#1F4D38
   style F fill:#FBD5E0,stroke:#A03A5C,color:#5C1F33
   style G fill:#FFD5C9,stroke:#A8483A,color:#5C2A20
 ```
