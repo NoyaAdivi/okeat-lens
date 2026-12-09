@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="theme.css">Its own design</a>:</b> a food magazine in soft lilac, peach and sage, a camera frame that finds a bowl, a flash, and the dish name with its nutrient bars.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="theme.css">Its own design</a>:</b> a food magazine in soft lilac, peach and sage, a camera frame that finds a bowl, a flash, and the dish name with its nutrient bars.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons. The draggable accessibility button wears the same soft pastels.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/okeat-lens/"><img src="https://img.shields.io/badge/Try_the_live_demo-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="Try the live demo"></a>

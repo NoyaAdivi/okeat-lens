@@ -6,7 +6,7 @@
 
 <p align="center"><a href="README.md"><img src="docs/readme/lang-en.svg" height="44" alt="English version"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="theme.css">עיצוב משלו</a>:</b> מגזין אוכל בצבעים עדינים של לילך, אפרסק ומרווה: מסגרת מצלמה שמוצאת קערה, פלאש, ושם המנה עם עמודות אבות המזון.<br>התפריט נמצא באמצע הסרגל העליון ולא זז, ולידו כפתורים פשוטים לשפה ולמצב כהה.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="theme.css">עיצוב משלו</a>:</b> מגזין אוכל בצבעים עדינים של לילך, אפרסק ומרווה: מסגרת מצלמה שמוצאת קערה, פלאש, ושם המנה עם עמודות אבות המזון.<br>התפריט נמצא באמצע הסרגל העליון ולא זז, ולידו כפתורים פשוטים לשפה ולמצב כהה. גם כפתור הנגישות שאפשר להזיז צבוע באותם פסטלים רכים של האתר.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/okeat-lens/"><img src="https://img.shields.io/badge/לדמו_החי-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="לדמו החי"></a>

@@ -129,3 +129,7 @@ html[data-theme="dark"] .rt-pill{ background:#4a4170!important }
   header.top .chip-link{ padding:8px 11px!important; font-size:.85rem }
   header.top .lang{ min-width:40px!important; height:40px; padding:0 8px!important }
 }
+
+/* accessibility button: soft pastel in this site's own colors */
+.nk-tab{background:linear-gradient(135deg,#FFE2B8,#D8F1C8)!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
+html[data-theme="dark"] body .nk-tab{background:linear-gradient(135deg,#FFE2B8,#D8F1C8)!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}
