@@ -147,7 +147,7 @@
 <p align="center"><a href="#how-it-works"><img src="docs/readme/screens-he.svg" width="100%" alt="ככה זה נראה"></a></p>
 
 <p align="center">
-  <a href="https://noyaadivi.github.io/okeat-lens/"><img src="docs/images/screenshot-he.png" width="80%" alt="דף הבית של Okeat Lens"></a>
+  <a href="https://noyaadivi.github.io/okeat-lens/"><img src="docs/social/screenshot-he.png" width="80%" alt="דף הבית של Okeat Lens"></a>
 </p>
 
 <p align="center">
