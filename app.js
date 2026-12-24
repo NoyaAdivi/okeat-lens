@@ -346,7 +346,7 @@ function render(items, animate = true) {
   if (cmpKey === best.key) cmpKey = null;
   $("dishName").textContent = nm(best);
   $("dishOther").textContent = lang === "he" ? best.en : best.he;
-  document.querySelector("#result .eyebrow").textContent = t(picked ? "youPicked" : "itLooks");
+  document.querySelector("#result .eyebrow").textContent = t(picked ? "youPicked" : best.confidence < 0.15 ? "notSure" : "itLooks");
   const pct = Math.round(best.confidence * 100);
   $("ring").hidden = picked;
   $("ring").style.setProperty("--p", animate ? 0 : pct);
