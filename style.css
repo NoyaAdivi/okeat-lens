@@ -90,7 +90,7 @@ h1{font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.05;margin:.2em 0;font-weight
 .bars .fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--peach),var(--pink),var(--lav));transition:width 1s cubic-bezier(.2,.8,.2,1)}
 .bars .pct{direction:ltr;color:var(--ink-soft)}
 
-.settings summary{cursor:pointer;font-weight:700;list-style:none}
+.settings summary{padding:8px 0;margin:-8px 0;cursor:pointer;font-weight:700;list-style:none}
 .settings summary::before{content:"⚙️ "}
 .seg{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .seg label{display:flex;gap:6px;align-items:center;background:var(--surface);border-radius:999px;padding:9px 14px;cursor:pointer;border:2px solid var(--lav)}
