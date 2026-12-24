@@ -101,3 +101,15 @@ html[data-theme="dark"] .nbar,html.dark .nbar,body.dark .nbar{--nb-g1:color-mix(
 .wk-goal{opacity:1!important}.wk-goal small{color:#6b5cb0!important}
 html[data-theme="dark"] .wk-goal small{color:#c9c1f5!important}
 html[data-theme="dark"] .presets button small{color:#d5cdf0!important;opacity:1!important}
+/* narrow phones: buttons never wrap to a second row, and nbar.js tightens the menu until it fits */
+@media (max-width:899px){
+  .nbar .nb-brand{ flex:1 1 0; overflow:hidden }
+  .nbar.nb-t1 .nb-links,.nbar.nb-t2 .nb-links{ gap:3px }
+  .nbar.nb-t1 .nb-links a{ padding:7px 5px }
+  .nbar.nb-t2 .nb-links a{ padding:8px 4px; font-size:.78rem }
+}
+@media (max-width:380px){
+  .nbar .nb-brand{ font-size:1.12rem; gap:7px } .nbar .nb-brand img{ width:34px; height:34px }
+  .nbar .nb-tools{ gap:4px } .nbar .nb-btn{ height:38px } .nbar .nb-ico{ width:38px } .nbar .nb-lang{ min-width:40px; padding:0 8px }
+}
+@media (max-width:340px){ .nbar .nb-brand{ font-size:1rem; gap:5px } .nbar .nb-brand img{ width:28px; height:28px } .nbar .nb-wrap{ padding-inline:10px } }
