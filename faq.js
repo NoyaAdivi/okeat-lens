@@ -27,6 +27,8 @@ window.NOYA_FAQ = {
   }
  ],
  "items": [
+  {"t": "food", "he": ["מה עושה הגלגל \"מה אוכלים היום?\"", "בוחרים סוג, למשל ישראלי או טבעוני, מושכים בידית, והגלגל נעצר על מנה אחת. אפשר לראות את כל הערכים שלה או להוסיף אותה ישר לארוחה."], "en": ["What does the \"What are we eating today?\" reel do?", "Pick a kind, like Israeli or vegan, pull the handle, and the reel stops on one dish. You can open its full details or add it straight to your meal."]},
+  {"t": "food", "he": ["איך עובד מעקב השתייה?", "לוחצים על כוס כדי למלא אותה, ולחיצה נוספת על הכוס האחרונה מרוקנת. הספירה נשמרת רק בדפדפן ומתאפסת כל יום."], "en": ["How does the water card work?", "Tap a glass to fill it, and tap the last full one again to empty it. The count stays in your browser and restarts every day."]},
   {
    "t": "scan",
    "he": [

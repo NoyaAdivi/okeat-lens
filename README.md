@@ -26,6 +26,9 @@
   and turns them into the diet hints <a href="https://okeat.vercel.app">Okeat</a> understands: vegan, vegetarian, gluten-free and kosher type.
 </p>
 
+<!-- new -->
+<p align="center"><a href="https://noyaadivi.github.io/okeat-lens/"><b>✨ New:</b></a> 🎰 "What are we eating today?" picks a dish · 💧 Today's glasses of water</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><a href="#the-model"><b>🍽️ 101</b></a><br><sub>dishes it recognizes</sub></td>

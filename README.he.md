@@ -28,6 +28,9 @@
   והופך אותן לרמזים ש-<a href="https://okeat.vercel.app">Okeat</a> מבין: טבעוני, צמחוני, ללא גלוטן וסוג כשרות.
 </p>
 
+<!-- new -->
+<p align="center"><a href="https://noyaadivi.github.io/okeat-lens/"><b>✨ חדש:</b></a> 🎰 "מה אוכלים היום?" בוחר מנה · 💧 כוסות המים של היום</p>
+
 <table align="center">
   <tr>
     <td align="center" width="25%"><a href="#the-model"><b>🍽️ 101</b></a><br><sub>מנות שהוא מזהה</sub></td>
